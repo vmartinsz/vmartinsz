@@ -1,7 +1,7 @@
 # Vitor de Camargo Martins
 
 Analista de Redes Júnior → Desenvolvedor Back-end Java.  
-Formado em Análise e Desenvolvimento de Sistemas (Impacta) e graduando em Inteligência Artificial (UNIVESP).
+Formado em Análise e Desenvolvimento de Sistemas (Impacta).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vmartinsz)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:vitormcamargo60@gmail.com)
