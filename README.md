@@ -1,7 +1,7 @@
 # Vitor de Camargo Martins
 
-Analista de suporte técnico no Mercado Livre, em transição para desenvolvimento back-end.  
-Formado em Análise e Desenvolvimento de Sistemas. Construindo projetos reais em Go com foco em boas práticas e arquitetura.
+Analista de Redes Jr. no Mercado Livre, em transição para desenvolvimento back-end.  
+Formado em Análise e Desenvolvimento de Sistemas. Estudando Java e arquitetura back-end na prática.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vmartinsz)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:vitormcamargo60@gmail.com)
@@ -10,9 +10,9 @@ Formado em Análise e Desenvolvimento de Sistemas. Construindo projetos reais em
 
 ## O que estou construindo
 
-Atualmente trabalho com suporte técnico presencial no Mercado Livre, onde lido diariamente com impressoras Zebra, handhelds, MDM e redes corporativas. Esse contexto me deu clareza do que quero construir como desenvolvedor.
+Atualmente atuo como **Analista de Redes Jr.** no Mercado Livre, lidando diariamente com infraestrutura corporativa, conectividade e observabilidade — trabalhando com **Zabbix, Grafana, NetBox, Firewall, ClearPass, VPN, Active Directory e MDM**, além de suporte remoto aos times técnicos de diferentes sites no Brasil. Essa vivência em produção me dá uma base forte de redes, segurança e diagnóstico para desenvolver sistemas mais resilientes.
 
-Meu projeto principal é o **PrintOps** — um sistema em Go para monitoramento e auto-remediação de impressoras Zebra em operações logísticas. Não está público ainda, mas é onde estou aprendendo arquitetura de software na prática.
+Estou focado no estudo de **Java** para desenvolvimento back-end — aplicando orientação a objetos, estrutura de projetos e boas práticas em código e APIs.
 
 ---
 
@@ -28,8 +28,7 @@ Meu projeto principal é o **PrintOps** — um sistema em Go para monitoramento 
 
 ## Stack
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
@@ -39,7 +38,7 @@ Meu projeto principal é o **PrintOps** — um sistema em Go para monitoramento 
 
 ## Foco atual
 
-- Clean Architecture em Go  
-- APIs REST com Gin e PostgreSQL  
-- Docker e containerização  
-- Estudando AWS e DevOps
+- Fundamentos de Java, POO e APIs REST
+- Arquitetura back-end e boas práticas de código
+- PostgreSQL, Docker e containerização
+- Fundamentos de AWS e DevOps
