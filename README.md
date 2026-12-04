@@ -1,18 +1,18 @@
 # Vitor de Camargo Martins
 
-Analista de Redes Jr. no Mercado Livre, em transição para desenvolvimento back-end.  
-Formado em Análise e Desenvolvimento de Sistemas. Estudando Java e arquitetura back-end na prática.
+Analista de Redes Júnior → Desenvolvedor Back-end Java.  
+Formado em Análise e Desenvolvimento de Sistemas (Impacta) e graduando em Inteligência Artificial (UNIVESP).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vmartinsz)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:vitormcamargo60@gmail.com)
 
 ---
 
-## O que estou construindo
+## Contexto e transição
 
-Atualmente atuo como **Analista de Redes Jr.** no Mercado Livre, lidando diariamente com infraestrutura corporativa, conectividade e observabilidade — trabalhando com **Zabbix, Grafana, NetBox, Firewall, ClearPass, VPN, Active Directory e MDM**, além de suporte remoto aos times técnicos de diferentes sites no Brasil. Essa vivência em produção me dá uma base forte de redes, segurança e diagnóstico para desenvolver sistemas mais resilientes.
+Atuo como **Analista de Redes Júnior** no Mercado Livre (time NATIS), dando suporte às operações em todo o Brasil com foco em redes, conectividade e observabilidade — no dia a dia lido com **troubleshooting de rede, FortiGate, ClearPass, VPN, Active Directory (roles e acessos), MDM, Zabbix, Grafana e Datadog**.
 
-Estou focado no estudo de **Java** para desenvolvimento back-end — aplicando orientação a objetos, estrutura de projetos e boas práticas em código e APIs.
+Estar perto da operação real e do monitoramento de ambientes me ajuda a pensar em software com mais atenção a falhas, logs, métricas e resiliência. Agora estou direcionando meus estudos e códigos para **desenvolvimento back-end com Java**, reaproveitando o que já construí em APIs REST, bancos relacionais e containers.
 
 ---
 
@@ -29,6 +29,8 @@ Estou focado no estudo de **Java** para desenvolvimento back-end — aplicando o
 ## Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
@@ -39,6 +41,6 @@ Estou focado no estudo de **Java** para desenvolvimento back-end — aplicando o
 ## Foco atual
 
 - Fundamentos de Java, POO e APIs REST
-- Arquitetura back-end e boas práticas de código
-- PostgreSQL, Docker e containerização
-- Fundamentos de AWS e DevOps
+- Estruturação de aplicações back-end e boas práticas
+- PostgreSQL, Docker e ambiente Linux
+- Observabilidade, redes e fundamentos de cloud/DevOps
